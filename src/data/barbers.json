@@ -1,0 +1,129 @@
+[
+  {
+    "id": "maya",
+    "name": {
+      "en": "Maya Khoury",
+      "ar": "مايا خوري"
+    },
+    "role": {
+      "en": "Hair Stylist",
+      "ar": "مصفّفة شعر"
+    },
+    "description": {
+      "en": "Maya looks at how your hair moves before she picks up the scissors. She loves soft, lived-in cuts, polished blow-dries and occasion styles that still feel like you.",
+      "ar": "تراقب مايا حركة شعرك قبل أن تمسك المقص. تحبّ القصّات الناعمة السهلة التسريح، والسشوار المرتّب، وتسريحات المناسبات التي تبقى قريبة من شخصيتك."
+    },
+    "portrait": "/images/team-maya.webp",
+    "specialties": [
+      {
+        "en": "Precision cuts",
+        "ar": "قصّات دقيقة"
+      },
+      {
+        "en": "Blow-dries",
+        "ar": "سشوار"
+      },
+      {
+        "en": "Occasion styling",
+        "ar": "تسريحات المناسبات"
+      }
+    ],
+    "serviceIds": [
+      "womens-haircut",
+      "wash-blow-dry",
+      "signature-styling",
+      "occasion-hair",
+      "deep-conditioning",
+      "hair-repair",
+      "scalp-care",
+      "nourishing-ritual",
+      "experience-refresh",
+      "experience-full-escape"
+    ],
+    "enabled": true,
+    "order": 1
+  },
+  {
+    "id": "rana",
+    "name": {
+      "en": "Rana Saliba",
+      "ar": "رنا صليبا"
+    },
+    "role": {
+      "en": "Hair Color Specialist",
+      "ar": "اختصاصية صبغ الشعر"
+    },
+    "description": {
+      "en": "Rana builds color slowly and softly, so it suits your skin tone and grows out well. Balayage and natural-looking highlights are her favorite work.",
+      "ar": "تبني رنا اللون بهدوء ونعومة، ليتناسب مع لون بشرتك ويطول بشكل جميل. البالياج والهايلايت الطبيعي هما أحبّ أعمالها إليها."
+    },
+    "portrait": "/images/team-rana.webp",
+    "specialties": [
+      {
+        "en": "Balayage",
+        "ar": "بالياج"
+      },
+      {
+        "en": "Soft highlights",
+        "ar": "هايلايت ناعم"
+      },
+      {
+        "en": "Color correction advice",
+        "ar": "نصائح لتصحيح اللون"
+      }
+    ],
+    "serviceIds": [
+      "full-color",
+      "highlights",
+      "balayage",
+      "root-touch-up",
+      "color-consultation",
+      "deep-conditioning",
+      "hair-repair",
+      "wash-blow-dry"
+    ],
+    "enabled": true,
+    "order": 2
+  },
+  {
+    "id": "lea",
+    "name": {
+      "en": "Lea Nassar",
+      "ar": "ليا نصّار"
+    },
+    "role": {
+      "en": "Spa Therapist",
+      "ar": "معالجة سبا"
+    },
+    "description": {
+      "en": "Lea runs the spa side of SOLÉA. Her facials and massages are unhurried and quiet, and she always asks how much pressure feels right.",
+      "ar": "تهتمّ ليا بقسم السبا في سوليا. جلساتها للبشرة والمساج هادئة ومن دون استعجال، وتسألك دائماً عن الضغط الذي يريحك."
+    },
+    "portrait": "/images/team-lea.webp",
+    "specialties": [
+      {
+        "en": "Facials",
+        "ar": "العناية بالبشرة"
+      },
+      {
+        "en": "Relaxing massage",
+        "ar": "مساج الاسترخاء"
+      },
+      {
+        "en": "Hand & foot care",
+        "ar": "العناية باليدين والقدمين"
+      }
+    ],
+    "serviceIds": [
+      "spa-relaxing-facial",
+      "spa-deep-cleansing",
+      "spa-relaxing-massage",
+      "spa-body-ritual",
+      "spa-hand-foot-care",
+      "experience-glow",
+      "experience-full-escape"
+    ],
+    "enabled": true,
+    "order": 3
+  }
+]

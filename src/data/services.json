@@ -1,0 +1,422 @@
+[
+  {
+    "id": "womens-haircut",
+    "name": {
+      "en": "Women's Haircut",
+      "ar": "قصّ شعر نسائي"
+    },
+    "description": {
+      "en": "A conversation about how you wear your hair, then a precise cut shaped to your face, texture and routine. Includes wash and a simple finish.",
+      "ar": "حديث قصير عن طريقة تسريحك لشعرك، ثم قصّة دقيقة تناسب وجهك ونوع شعرك وروتينك. يشمل الغسيل وتجفيفاً بسيطاً."
+    },
+    "category": {
+      "en": "Haircuts & Styling",
+      "ar": "القص والتصفيف"
+    },
+    "image": "/images/service-womens-haircut.webp",
+    "priceCents": 3500,
+    "duration": 60,
+    "enabled": true,
+    "order": 1
+  },
+  {
+    "id": "wash-blow-dry",
+    "name": {
+      "en": "Hair Wash & Blow-Dry",
+      "ar": "غسيل وسشوار"
+    },
+    "description": {
+      "en": "A relaxing wash and a smooth, bouncy blow-dry with a round brush. Price varies with hair length.",
+      "ar": "غسيل مريح وسشوار ناعم ومليء بالحركة بالفرشاة الدائرية. يختلف السعر بحسب طول الشعر."
+    },
+    "category": {
+      "en": "Haircuts & Styling",
+      "ar": "القص والتصفيف"
+    },
+    "image": "/images/service-wash-blow-dry.webp",
+    "priceCents": 2500,
+    "duration": 45,
+    "enabled": true,
+    "order": 2
+  },
+  {
+    "id": "signature-styling",
+    "name": {
+      "en": "Signature Styling",
+      "ar": "تسريحة سوليا"
+    },
+    "description": {
+      "en": "Soft waves, polished curls or sleek lengths, styled to last through your day or evening.",
+      "ar": "تموّجات ناعمة أو كيرلي مرتّب أو شعر أملس لامع، بتسريحة تدوم طوال نهارك أو سهرتك."
+    },
+    "category": {
+      "en": "Haircuts & Styling",
+      "ar": "القص والتصفيف"
+    },
+    "image": "/images/service-signature-styling.webp",
+    "priceCents": 4000,
+    "duration": 60,
+    "enabled": true,
+    "order": 3
+  },
+  {
+    "id": "occasion-hair",
+    "name": {
+      "en": "Special Occasion Hairstyling",
+      "ar": "تسريحة المناسبات"
+    },
+    "description": {
+      "en": "An updo, half-up style or romantic waves for weddings, engagements and evenings out. A short trial can be arranged on request.",
+      "ar": "رفعة أو نصف رفعة أو تموّجات رومانسية للأعراس والخطوبات والسهرات. يمكن ترتيب تجربة قصيرة عند الطلب."
+    },
+    "category": {
+      "en": "Haircuts & Styling",
+      "ar": "القص والتصفيف"
+    },
+    "image": "/images/service-occasion-hair.webp",
+    "priceCents": 7500,
+    "duration": 90,
+    "enabled": true,
+    "order": 4
+  },
+  {
+    "id": "full-color",
+    "name": {
+      "en": "Full Hair Color",
+      "ar": "صبغة كاملة"
+    },
+    "description": {
+      "en": "Even, all-over color from roots to ends, matched to your skin tone and the shade you have in mind.",
+      "ar": "لون متجانس من الجذور حتى الأطراف، يُختار ليتناسب مع لون بشرتك والدرجة التي تتخيّلينها."
+    },
+    "category": {
+      "en": "Hair Color",
+      "ar": "صبغ الشعر"
+    },
+    "image": "/images/service-full-color.webp",
+    "priceCents": 8000,
+    "duration": 120,
+    "enabled": true,
+    "order": 5
+  },
+  {
+    "id": "highlights",
+    "name": {
+      "en": "Highlights",
+      "ar": "هايلايت"
+    },
+    "description": {
+      "en": "Foil highlights placed to add brightness and dimension. Final price depends on length and the number of foils.",
+      "ar": "خصلات بالفويل تضيف إشراقة وعمقاً للون. يتحدّد السعر النهائي بحسب الطول وعدد الخصلات."
+    },
+    "category": {
+      "en": "Hair Color",
+      "ar": "صبغ الشعر"
+    },
+    "image": "/images/service-highlights.webp",
+    "priceCents": 11000,
+    "duration": 150,
+    "enabled": true,
+    "order": 6
+  },
+  {
+    "id": "balayage",
+    "name": {
+      "en": "Balayage",
+      "ar": "بالياج"
+    },
+    "description": {
+      "en": "Hand-painted color that melts softly from root to tip and grows out gracefully. A consultation is recommended first.",
+      "ar": "لون يُرسم باليد ويذوب بنعومة من الجذور حتى الأطراف ويطول بشكل جميل. يُنصح بالاستشارة أولاً."
+    },
+    "category": {
+      "en": "Hair Color",
+      "ar": "صبغ الشعر"
+    },
+    "image": "/images/service-balayage.webp",
+    "priceCents": 15000,
+    "duration": 180,
+    "enabled": true,
+    "order": 7
+  },
+  {
+    "id": "root-touch-up",
+    "name": {
+      "en": "Root Touch-Up",
+      "ar": "صبغ الجذور"
+    },
+    "description": {
+      "en": "Color applied to new regrowth to blend seamlessly with your existing shade.",
+      "ar": "صبغ الجذور الجديدة لتندمج بسلاسة مع لونك الحالي."
+    },
+    "category": {
+      "en": "Hair Color",
+      "ar": "صبغ الشعر"
+    },
+    "image": "/images/service-root-touch-up.webp",
+    "priceCents": 5000,
+    "duration": 75,
+    "enabled": true,
+    "order": 8
+  },
+  {
+    "id": "color-consultation",
+    "name": {
+      "en": "Color Consultation",
+      "ar": "استشارة لون"
+    },
+    "description": {
+      "en": "Twenty minutes to talk through shades, maintenance and the right technique for your hair before any color service.",
+      "ar": "عشرون دقيقة للحديث عن الدرجات والعناية والتقنية المناسبة لشعرك قبل أي خدمة صبغ."
+    },
+    "category": {
+      "en": "Hair Color",
+      "ar": "صبغ الشعر"
+    },
+    "image": "/images/service-color-consultation.webp",
+    "priceCents": 1000,
+    "duration": 20,
+    "enabled": true,
+    "order": 9
+  },
+  {
+    "id": "deep-conditioning",
+    "name": {
+      "en": "Deep Conditioning",
+      "ar": "ترطيب عميق"
+    },
+    "description": {
+      "en": "A rich conditioning mask left to work under gentle warmth, for softer, shinier hair.",
+      "ar": "ماسك ترطيب غني يُترك ليعمل مع حرارة لطيفة، لشعر أنعم وأكثر لمعاناً."
+    },
+    "category": {
+      "en": "Hair Treatments",
+      "ar": "علاجات الشعر"
+    },
+    "image": "/images/service-deep-conditioning.webp",
+    "priceCents": 3000,
+    "duration": 45,
+    "enabled": true,
+    "order": 10
+  },
+  {
+    "id": "hair-repair",
+    "name": {
+      "en": "Hair Repair Treatment",
+      "ar": "علاج إصلاح الشعر"
+    },
+    "description": {
+      "en": "A strengthening treatment for hair that feels dry or stressed after color, heat or sun.",
+      "ar": "علاج مقوٍّ للشعر الذي يبدو جافاً أو متعباً بعد الصبغة أو الحرارة أو الشمس."
+    },
+    "category": {
+      "en": "Hair Treatments",
+      "ar": "علاجات الشعر"
+    },
+    "image": "/images/service-hair-repair.webp",
+    "priceCents": 5500,
+    "duration": 60,
+    "enabled": true,
+    "order": 11
+  },
+  {
+    "id": "scalp-care",
+    "name": {
+      "en": "Scalp Care",
+      "ar": "العناية بفروة الرأس"
+    },
+    "description": {
+      "en": "A gentle cleanse, light exfoliation and massage to leave the scalp feeling fresh and balanced.",
+      "ar": "تنظيف لطيف وتقشير خفيف وتدليك يترك فروة الرأس منتعشة ومتوازنة."
+    },
+    "category": {
+      "en": "Hair Treatments",
+      "ar": "علاجات الشعر"
+    },
+    "image": "/images/service-scalp-care.webp",
+    "priceCents": 4000,
+    "duration": 45,
+    "enabled": true,
+    "order": 12
+  },
+  {
+    "id": "nourishing-ritual",
+    "name": {
+      "en": "Nourishing Hair Ritual",
+      "ar": "طقس تغذية الشعر"
+    },
+    "description": {
+      "en": "Our slow ritual: warm oil, a long scalp massage, a nourishing mask and a soft blow-dry.",
+      "ar": "طقسنا الهادئ: زيت دافئ وتدليك طويل لفروة الرأس وماسك مغذٍّ وسشوار ناعم."
+    },
+    "category": {
+      "en": "Hair Treatments",
+      "ar": "علاجات الشعر"
+    },
+    "image": "/images/service-nourishing-ritual.webp",
+    "priceCents": 6000,
+    "duration": 75,
+    "enabled": true,
+    "order": 13
+  },
+  {
+    "id": "spa-relaxing-facial",
+    "name": {
+      "en": "Relaxing Facial",
+      "ar": "تنظيف بشرة مريح"
+    },
+    "description": {
+      "en": "A calming facial with cleansing, a soothing mask and a slow facial massage.",
+      "ar": "جلسة مهدّئة للبشرة تشمل التنظيف وماسكاً ملطّفاً وتدليكاً هادئاً للوجه."
+    },
+    "category": {
+      "en": "Face",
+      "ar": "الوجه"
+    },
+    "image": "/images/spa-relaxing-facial.webp",
+    "priceCents": 5500,
+    "duration": 60,
+    "enabled": true,
+    "order": 14
+  },
+  {
+    "id": "spa-deep-cleansing",
+    "name": {
+      "en": "Deep Cleansing Facial",
+      "ar": "تنظيف بشرة عميق"
+    },
+    "description": {
+      "en": "Steam, gentle extraction and a purifying mask to leave the skin feeling clean and fresh.",
+      "ar": "بخار وتنظيف لطيف للمسام وماسك منقٍّ يترك البشرة نظيفة ومنتعشة."
+    },
+    "category": {
+      "en": "Face",
+      "ar": "الوجه"
+    },
+    "image": "/images/spa-deep-cleansing.webp",
+    "priceCents": 7000,
+    "duration": 75,
+    "enabled": true,
+    "order": 15
+  },
+  {
+    "id": "spa-relaxing-massage",
+    "name": {
+      "en": "Relaxing Massage",
+      "ar": "مساج استرخاء"
+    },
+    "description": {
+      "en": "A full-body massage with warm oil and slow, flowing pressure to help you unwind.",
+      "ar": "مساج لكامل الجسم بزيت دافئ وضغط هادئ ومتواصل يساعدك على الاسترخاء."
+    },
+    "category": {
+      "en": "Body",
+      "ar": "الجسم"
+    },
+    "image": "/images/spa-relaxing-massage.webp",
+    "priceCents": 6500,
+    "duration": 60,
+    "enabled": true,
+    "order": 16
+  },
+  {
+    "id": "spa-body-ritual",
+    "name": {
+      "en": "Body Relaxation Treatment",
+      "ar": "جلسة استرخاء للجسم"
+    },
+    "description": {
+      "en": "A gentle body scrub followed by a nourishing wrap and a light massage.",
+      "ar": "تقشير لطيف للجسم يليه لفّ مغذٍّ وتدليك خفيف."
+    },
+    "category": {
+      "en": "Body",
+      "ar": "الجسم"
+    },
+    "image": "/images/spa-body-ritual.webp",
+    "priceCents": 8500,
+    "duration": 90,
+    "enabled": true,
+    "order": 17
+  },
+  {
+    "id": "spa-hand-foot-care",
+    "name": {
+      "en": "Hand & Foot Care",
+      "ar": "عناية باليدين والقدمين"
+    },
+    "description": {
+      "en": "Nail shaping, cuticle care, a soothing soak and massage, finished with polish of your choice.",
+      "ar": "تشذيب الأظافر والعناية بالجلد المحيط، مع نقع وتدليك مريح، وطلاء باللون الذي تختارينه."
+    },
+    "category": {
+      "en": "Hands & Feet",
+      "ar": "اليدين والقدمين"
+    },
+    "image": "/images/spa-hand-foot-care.webp",
+    "priceCents": 4500,
+    "duration": 75,
+    "enabled": true,
+    "order": 18
+  },
+  {
+    "id": "experience-refresh",
+    "name": {
+      "en": "The Refresh",
+      "ar": "التجديد"
+    },
+    "description": {
+      "en": "A women's haircut followed by a full wash and blow-dry. Your style, refreshed in one visit.",
+      "ar": "قصّ شعر نسائي يليه غسيل وسشوار كامل. إطلالتك متجدّدة في زيارة واحدة."
+    },
+    "category": {
+      "en": "Signature Experience",
+      "ar": "تجربة مميّزة"
+    },
+    "image": "/images/package-refresh.webp",
+    "priceCents": 5500,
+    "duration": 90,
+    "enabled": true,
+    "order": 19
+  },
+  {
+    "id": "experience-glow",
+    "name": {
+      "en": "The Glow",
+      "ar": "الإشراقة"
+    },
+    "description": {
+      "en": "A relaxing facial paired with a relaxing massage, for a calm, rested glow.",
+      "ar": "تنظيف بشرة مريح مع مساج استرخاء، لإشراقة هادئة ومرتاحة."
+    },
+    "category": {
+      "en": "Signature Experience",
+      "ar": "تجربة مميّزة"
+    },
+    "image": "/images/package-glow.webp",
+    "priceCents": 11000,
+    "duration": 120,
+    "enabled": true,
+    "order": 20
+  },
+  {
+    "id": "experience-full-escape",
+    "name": {
+      "en": "The Full Escape",
+      "ar": "الهروب الكامل"
+    },
+    "description": {
+      "en": "A nourishing hair treatment followed by a relaxing spa massage. Our longest moment for yourself.",
+      "ar": "علاج مغذٍّ للشعر يليه مساج استرخاء في السبا. أطول لحظة لكِ وحدكِ."
+    },
+    "category": {
+      "en": "Signature Experience",
+      "ar": "تجربة مميّزة"
+    },
+    "image": "/images/package-full-escape.webp",
+    "priceCents": 13500,
+    "duration": 150,
+    "enabled": true,
+    "order": 21
+  }
+]

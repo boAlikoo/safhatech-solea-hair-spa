@@ -1,0 +1,59 @@
+{
+  "id": "solea",
+  "name": {
+    "en": "SOLÉA Hair & Spa",
+    "ar": "سوليا للشعر والسبا"
+  },
+  "wordmark": {
+    "en": "SOLÉA",
+    "ar": "سوليا"
+  },
+  "signature": {
+    "en": "Hair Studio & Spa · Beirut",
+    "ar": "استوديو شعر وسبا · بيروت"
+  },
+  "description": {
+    "en": "A space to refresh your style, embrace your beauty and enjoy a moment entirely for yourself.",
+    "ar": "مساحة لتجدّدي إطلالتك، وتحتفي بجمالك، وتستمتعي بلحظة لكِ وحدكِ."
+  },
+  "address": {
+    "en": "First Floor, Abdel Wahab El Inglizi Street, Achrafieh, Beirut",
+    "ar": "الطابق الأول، شارع عبد الوهاب الإنكليزي، الأشرفية، بيروت"
+  },
+  "demo": true,
+  "timezone": "Asia/Beirut",
+  "contact": {
+    "phone": "",
+    "whatsapp": "",
+    "instagram": "",
+    "maps": ""
+  },
+  "hero": {
+    "title": [
+      {
+        "en": "Your beauty.",
+        "ar": "جمالكِ."
+      },
+      {
+        "en": "Your moment.",
+        "ar": "لحظتكِ."
+      }
+    ],
+    "description": {
+      "en": "A space to refresh your style, embrace your beauty and enjoy a moment entirely for yourself.",
+      "ar": "مساحة لتجدّدي إطلالتك، وتحتفي بجمالك، وتستمتعي بلحظة لكِ وحدكِ."
+    },
+    "image": "/images/hero-portrait.webp",
+    "alt": {
+      "en": "A woman with long, flowing auburn hair in soft natural light",
+      "ar": "امرأة بشعر كستنائي طويل منسدل في ضوء طبيعي ناعم"
+    }
+  },
+  "storefront": {
+    "image": "/images/salon-mirrors.webp",
+    "alt": {
+      "en": "Styling stations with tall wooden mirrors and a stylist at work",
+      "ar": "مرايا خشبية طويلة في محطات التصفيف ومصفّفة أثناء العمل"
+    }
+  }
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "hero-balayage",
+    "image": "/images/hero-balayage.webp",
+    "alt": {
+      "en": "Long balayage waves seen from behind, among orange flowers",
+      "ar": "تموّجات بالياج طويلة من الخلف بين أزهار برتقالية"
+    }
+  },
+  {
+    "id": "intro-texture",
+    "image": "/images/intro-texture.webp",
+    "alt": {
+      "en": "Close-up of warm copper waves catching the light",
+      "ar": "تموّجات نحاسية دافئة تلتقط الضوء عن قرب"
+    }
+  },
+  {
+    "id": "balayage",
+    "image": "/images/gallery-balayage.webp",
+    "alt": {
+      "en": "Honey balayage on long, loose waves",
+      "ar": "بالياج بلون العسل على تموّجات طويلة ومنسدلة"
+    },
+    "caption": {
+      "en": "Honey balayage",
+      "ar": "بالياج عسلي"
+    }
+  },
+  {
+    "id": "soft-balayage",
+    "image": "/images/gallery-soft-balayage.webp",
+    "alt": {
+      "en": "Soft brunette-to-blonde balayage on a woman in a grey blazer",
+      "ar": "بالياج ناعم من البني إلى الأشقر على امرأة ترتدي سترة رمادية"
+    },
+    "caption": {
+      "en": "Soft balayage",
+      "ar": "بالياج ناعم"
+    }
+  },
+  {
+    "id": "blonde-waves",
+    "image": "/images/gallery-blonde-waves.webp",
+    "alt": {
+      "en": "Long golden blonde waves after a blowout",
+      "ar": "تموّجات شقراء ذهبية طويلة بعد السشوار"
+    },
+    "caption": {
+      "en": "Golden waves",
+      "ar": "تموّجات ذهبية"
+    }
+  },
+  {
+    "id": "color",
+    "image": "/images/gallery-color.webp",
+    "alt": {
+      "en": "Dark roots with bright platinum front panels",
+      "ar": "جذور داكنة مع خصلات أمامية بلاتينية لامعة"
+    },
+    "caption": {
+      "en": "Color transformation",
+      "ar": "تحوّل اللون"
+    }
+  },
+  {
+    "id": "blowout",
+    "image": "/images/gallery-blowout.webp",
+    "alt": {
+      "en": "A voluminous chestnut blowout with soft curled ends",
+      "ar": "سشوار كستنائي غني بالحجم مع أطراف ملفوفة بنعومة"
+    },
+    "caption": {
+      "en": "Bouncy blowout",
+      "ar": "سشوار مليء بالحركة"
+    }
+  },
+  {
+    "id": "layered-cut",
+    "image": "/images/gallery-layered-cut.webp",
+    "alt": {
+      "en": "Long dark hair cut in soft face-framing layers",
+      "ar": "شعر داكن طويل بقصّة مدرّجة ناعمة حول الوجه"
+    },
+    "caption": {
+      "en": "Layered cut",
+      "ar": "قصّة مدرّجة"
+    }
+  },
+  {
+    "id": "half-up",
+    "image": "/images/gallery-half-up.webp",
+    "alt": {
+      "en": "A half-up bridal style with a jewelled hairpiece and loose waves",
+      "ar": "تسريحة نصف رفعة للعروس مع إكسسوار لامع وتموّجات منسدلة"
+    },
+    "caption": {
+      "en": "Occasion half-up",
+      "ar": "نصف رفعة للمناسبات"
+    }
+  },
+  {
+    "id": "floral-updo",
+    "image": "/images/gallery-floral-updo.webp",
+    "alt": {
+      "en": "A braided updo decorated with small white flowers",
+      "ar": "رفعة مضفورة مزيّنة بأزهار بيضاء صغيرة"
+    },
+    "caption": {
+      "en": "Floral updo",
+      "ar": "رفعة بالورد"
+    }
+  },
+  {
+    "id": "space-stations",
+    "image": "/images/space-stations.webp",
+    "alt": {
+      "en": "Bright styling stations with round illuminated mirrors",
+      "ar": "محطات تصفيف مضيئة بمرايا دائرية"
+    },
+    "caption": {
+      "en": "Styling stations",
+      "ar": "محطات التصفيف"
+    }
+  },
+  {
+    "id": "space-wash",
+    "image": "/images/space-wash.webp",
+    "alt": {
+      "en": "A client relaxing at the hair-washing basin",
+      "ar": "زبونة تسترخي عند مغسلة الشعر"
+    },
+    "caption": {
+      "en": "The wash lounge",
+      "ar": "ركن الغسيل"
+    }
+  },
+  {
+    "id": "space-spa-room",
+    "image": "/images/space-spa-room.webp",
+    "alt": {
+      "en": "A quiet spa room with a folded towel and a candle on the treatment bed",
+      "ar": "غرفة سبا هادئة فيها منشفة مطويّة وشمعة على سرير العلاج"
+    },
+    "caption": {
+      "en": "The spa room",
+      "ar": "غرفة السبا"
+    }
+  },
+  {
+    "id": "space-detail",
+    "image": "/images/space-detail.webp",
+    "alt": {
+      "en": "Brushes and scissors resting on a warm wooden counter",
+      "ar": "فراشٍ ومقصّات على طاولة خشبية دافئة"
+    },
+    "caption": {
+      "en": "Details",
+      "ar": "التفاصيل"
+    }
+  }
+]

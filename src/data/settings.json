@@ -1,0 +1,22 @@
+{
+  "defaultLanguage": "en",
+  "defaultCurrency": "USD",
+  "exchangeRate": 89500,
+  "appointment": {
+    "intervalMinutes": 30,
+    "maxAdvanceDays": 30
+  },
+  "features": {
+    "barbers": true,
+    "offers": false,
+    "gallery": true,
+    "appointments": true,
+    "currency": false,
+    "language": true,
+    "status": true,
+    "phone": true,
+    "whatsapp": true,
+    "instagram": true,
+    "maps": true
+  }
+}

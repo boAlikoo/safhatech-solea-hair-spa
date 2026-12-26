@@ -1,0 +1,18 @@
+[
+  {
+    "id": "weekday-blow-dry",
+    "serviceId": "wash-blow-dry",
+    "title": {
+      "en": "Weekday Blow-Dry",
+      "ar": "سشوار أيام الأسبوع"
+    },
+    "description": {
+      "en": "A wash and blow-dry at a lower price on weekday mornings.",
+      "ar": "غسيل وسشوار بسعر أقل صباح أيام الأسبوع."
+    },
+    "priceCents": 2000,
+    "originalPriceCents": 2500,
+    "enabled": true,
+    "order": 1
+  }
+]
